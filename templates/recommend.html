@@ -1,0 +1,29 @@
+<h2>Recommended Books</h2>
+
+<table border="1">
+
+<tr>
+
+<th>Title</th>
+<th>Author</th>
+<th>Category</th>
+
+</tr>
+
+{% for book in books %}
+
+<tr>
+
+<td>{{book[1]}}</td>
+<td>{{book[2]}}</td>
+<td>{{book[3]}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/user">Back</a>

@@ -1,0 +1,67 @@
+<h1>Admin Dashboard</h1>
+
+<h3>Add Book</h3>
+
+<form action="/add_book" method="POST">
+
+<input type="text" name="title" placeholder="Title"><br>
+
+<input type="text" name="author" placeholder="Author"><br>
+
+<input type="text" name="category" placeholder="Category"><br>
+
+<input type="number" name="quantity" placeholder="Quantity"><br><br>
+
+<button>Add Book</button>
+
+</form>
+
+
+<h3>Books</h3>
+
+<table border="1">
+
+<tr>
+<th>Title</th>
+<th>Author</th>
+<th>Category</th>
+<th>Quantity</th>
+</tr>
+
+{% for book in books %}
+
+<tr>
+
+<td>{{book[1]}}</td>
+<td>{{book[2]}}</td>
+<td>{{book[3]}}</td>
+<td>{{book[4]}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+
+<h3>Registered Users</h3>
+
+<table border="1">
+
+<tr>
+<th>Name</th>
+<th>Username</th>
+</tr>
+
+{% for user in users %}
+
+<tr>
+
+<td>{{user[0]}}</td>
+<td>{{user[1]}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>

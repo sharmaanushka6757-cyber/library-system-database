@@ -1,0 +1,51 @@
+<h2>User Dashboard</h2>
+
+<form action="/search" method="POST">
+
+<input type="text" name="keyword" placeholder="Search books">
+
+<button>Search</button>
+
+</form>
+
+<br>
+
+<table border="1">
+
+<tr>
+
+<th>Title</th>
+<th>Author</th>
+<th>Category</th>
+<th>Action</th>
+
+</tr>
+
+{% for book in books %}
+
+<tr>
+
+<td>{{book[1]}}</td>
+<td>{{book[2]}}</td>
+<td>{{book[3]}}</td>
+
+<td>
+
+<a href="/issue/{{book[0]}}">
+<button>Issue</button>
+</a>
+
+<a href="/return/{{book[0]}}">
+<button>Return</button>
+</a>
+<a href="/recommend/{{book[0]}}">
+<button>Recommend</button>
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
